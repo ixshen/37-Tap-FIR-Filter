@@ -1,0 +1,36 @@
+# Vivado / Vitis generated output (regenerable)
+*.cache/
+*.runs/
+*.gen/
+*.hw/
+*.sim/
+*.ip_user_files/
+.Xil/
+_ide/
+csim/
+sim/
+syn/
+impl/
+*.jou
+*.str
+*.backup.*
+vitis-comp.json
+compile_commands.json
+
+# Build artefacts
+*.o
+*.d
+*.exe
+benchmark/gpp_bench
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+python/out/
+
+# IDEs / OS
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

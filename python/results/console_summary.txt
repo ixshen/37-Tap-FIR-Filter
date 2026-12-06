@@ -1,0 +1,14 @@
+Input samples: 1001
+Input SNR (whole record): 11.199290 dB
+Tested 147 Hamming bandpass designs on 901 common reference samples.
+Recommended: 37 taps, order 36, design band 9.5-10.5 MHz
+Delay: 18 samples = 0.360 us
+Expected SNR (nominal AWGN model): 22.096403 dB
+Output SNR (common interval): 22.604429 dB
+Output SNR (all 965 steady-state samples): 22.710848 dB
+Output SNR (float32 serial arithmetic): 22.710848 dB
+Output SNR (startup included, delay aligned): 22.310450 dB
+Minimum measured passing design: 21 taps, SNR 20.200084 dB
+Coefficients: C:\Users\User\OneDrive - Universiti Teknologi Malaysia (UTM)\UTM\Year 4 Sem 1\DSP Architecture\PyCharm\Project1\coeffs.txt
+Plots and explanation: C:\Users\User\OneDrive - Universiti Teknologi Malaysia (UTM)\UTM\Year 4 Sem 1\DSP Architecture\PyCharm\Project1\fir_results
+PASS: causal streaming agrees with convolution; coefficients round-trip; symmetry and tone gain verified; input hashes unchanged.

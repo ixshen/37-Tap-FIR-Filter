@@ -1,0 +1,14 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../../../Users/User/Documents/FIR_Minimum/fir_tb.cpp in debug mode
+   Compiling ../../../../../../../Users/User/Documents/FIR_Minimum/fir_filter.cpp in debug mode
+   Generating csim.exe
+Input samples: 1001
+Taps: 37
+Group delay: 18 samples
+Maximum error vs Python: 2.99057798525e-07
+Comparison tolerance: 1e-05
+Mismatched samples: 0
+Steady-state SNR: 22.710847651 dB
+PASS
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
