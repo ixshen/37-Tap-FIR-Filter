@@ -1,0 +1,395 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date              : Sat Dec  5 23:08:48 2026
+| Host              : LAPTOP-RD5D6FLA running 64-bit major release  (build 9200)
+| Command           : report_timing_summary -file C:/FPGA/fir_opt_viv/fir_v1/timing_impl.rpt
+| Design            : fir_bd_wrapper
+| Device            : xcku3p-ffva676
+| Speed File        : -3  PRODUCTION 1.29 05-01-2022
+| Design State      : Routed
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity  Description                    Violations  
+---------  --------  -----------------------------  ----------  
+TIMING-18  Warning   Missing input or output delay  70          
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (35)
+6. checking no_output_delay (35)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (35)
+-------------------------------
+ There are 35 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (35)
+--------------------------------
+ There are 35 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      6.131        0.000                      0                 6509        0.023        0.000                      0                 6509        4.725        0.000                       0                  2811  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock    Waveform(ns)       Period(ns)      Frequency(MHz)
+-----    ------------       ----------      --------------
+fir_clk  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+fir_clk             6.131        0.000                      0                 6509        0.023        0.000                      0                 6509        4.725        0.000                       0                  2811  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  fir_clk
+  To Clock:  fir_clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        6.131ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.023ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.725ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             6.131ns  (required time - arrival time)
+  Source:                 fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/din1_buf1_reg[13]/C
+                            (rising edge-triggered cell FDRE clocked by fir_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by fir_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             fir_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (fir_clk rise@10.000ns - fir_clk rise@0.000ns)
+  Data Path Delay:        3.776ns  (logic 2.537ns (67.189%)  route 1.239ns (32.811%))
+  Logic Levels:           12  (DSP_A_B_DATA=1 DSP_ALU=3 DSP_M_DATA=1 DSP_MULTIPLIER=1 DSP_OUTPUT=3 DSP_PREADD_DATA=1 LUT4=1 LUT5=1)
+  Clock Path Skew:        -0.081ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.744ns = ( 11.744 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.389ns
+    Clock Pessimism Removal (CPR):    0.564ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.244ns (routing 0.405ns, distribution 0.839ns)
+  Clock Net Delay (Destination): 1.092ns (routing 0.370ns, distribution 0.722ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock fir_clk rise edge)    0.000     0.000 r  <hidden>
+    AA10                                              0.000     0.000 r  ap_clk_0
+                         net (fo=0)                   0.000     0.000    ap_clk_0_IBUF_inst/I
+    AA10                 INBUF (Prop_INBUF_HDIOB_M_PAD_O)
+                                                      0.919     0.919 r  ap_clk_0_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.919    ap_clk_0_IBUF_inst/OUT
+    AA10                 IBUFCTRL (Prop_IBUFCTRL_HDIOB_M_I_O)
+                                                      0.000     0.919 r  ap_clk_0_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.198     1.117    ap_clk_0_IBUF
+    BUFGCE_HDIO_X0Y3     BUFGCE (Prop_BUFCE_BUFGCE_HDIO_I_O)
+                                                      0.028     1.145 r  ap_clk_0_IBUF_BUFG_inst/O
+    X0Y1 (CLOCK_ROOT)    net (fo=2840, routed)        1.244     2.389    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/ap_clk
+    SLICE_X29Y135        FDRE                                         r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/din1_buf1_reg[13]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X29Y135        FDRE (Prop_DFF_SLICEM_C_Q)
+                                                      0.068     2.457 f  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/din1_buf1_reg[13]/Q
+                         net (fo=2, routed)           0.511     2.968    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y58        DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[13]_B2_DATA[13])
+                                                      0.117     3.085 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.000     3.085    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y58        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[13]_B2B1[13])
+                                                      0.061     3.146 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.000     3.146    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y58        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[13]_U[42])
+                                                      0.462     3.608 f  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.000     3.608    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y58        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[42]_U_DATA[42])
+                                                      0.035     3.643 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.000     3.643    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y58        DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[42]_ALU_OUT[47])
+                                                      0.451     4.094 f  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.000     4.094    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y58        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.098     4.192 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.014     4.206    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y59        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[47])
+                                                      0.422     4.628 f  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.000     4.628    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y59        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[47]_PCOUT[47])
+                                                      0.098     4.726 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.073     4.799    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y60        DSP_ALU (Prop_DSP_ALU_DSP48E2_PCIN[47]_ALU_OUT[30])
+                                                      0.422     5.221 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.000     5.221    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP48E2_X6Y60        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[30]_P[30])
+                                                      0.089     5.310 f  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.196     5.506    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X35Y152        LUT4 (Prop_F6LUT_SLICEM_I3_O)
+                                                      0.081     5.587 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=8, routed)           0.374     5.961    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X34Y155        LUT5 (Prop_D6LUT_SLICEM_I3_O)
+                                                      0.133     6.094 r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.071     6.165    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X34Y155        FDRE                                         r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock fir_clk rise edge)   10.000    10.000 r  <hidden>
+    AA10                                              0.000    10.000 r  ap_clk_0
+                         net (fo=0)                   0.000    10.000    ap_clk_0_IBUF_inst/I
+    AA10                 INBUF (Prop_INBUF_HDIOB_M_PAD_O)
+                                                      0.465    10.465 r  ap_clk_0_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.465    ap_clk_0_IBUF_inst/OUT
+    AA10                 IBUFCTRL (Prop_IBUFCTRL_HDIOB_M_I_O)
+                                                      0.000    10.465 r  ap_clk_0_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.163    10.628    ap_clk_0_IBUF
+    BUFGCE_HDIO_X0Y3     BUFGCE (Prop_BUFCE_BUFGCE_HDIO_I_O)
+                                                      0.024    10.652 r  ap_clk_0_IBUF_BUFG_inst/O
+    X0Y1 (CLOCK_ROOT)    net (fo=2840, routed)        1.092    11.744    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X34Y155        FDRE                                         r  fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism              0.564    12.308    <hidden>
+                         clock uncertainty           -0.035    12.272    <hidden>
+    SLICE_X34Y155        FDRE (Setup_DFF_SLICEM_C_D)
+                                                      0.023    12.295    fir_bd_i/fir_filter_0/inst/fmul_32ns_32ns_32_3_max_dsp_1_U2/fir_filter_fmul_32ns_32ns_32_3_max_dsp_1_ip_u/U0/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                         12.295    <hidden>
+                         arrival time                          -6.165    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  6.131    <hidden>
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.023ns  (arrival time - required time)
+  Source:                 fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_reg[6]/C
+                            (rising edge-triggered cell FDRE clocked by fir_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_load_reg_1259_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by fir_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             fir_clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (fir_clk rise@0.000ns - fir_clk rise@0.000ns)
+  Data Path Delay:        0.126ns  (logic 0.038ns (30.159%)  route 0.088ns (69.841%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.056ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.610ns
+    Source Clock Delay      (SCD):    1.189ns
+    Clock Pessimism Removal (CPR):    0.365ns
+  Clock Net Delay (Source):      0.724ns (routing 0.242ns, distribution 0.482ns)
+  Clock Net Delay (Destination): 0.833ns (routing 0.269ns, distribution 0.564ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock fir_clk rise edge)    0.000     0.000 r  <hidden>
+    AA10                                              0.000     0.000 r  ap_clk_0
+                         net (fo=0)                   0.000     0.000    ap_clk_0_IBUF_inst/I
+    AA10                 INBUF (Prop_INBUF_HDIOB_M_PAD_O)
+                                                      0.358     0.358 r  ap_clk_0_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.358    ap_clk_0_IBUF_inst/OUT
+    AA10                 IBUFCTRL (Prop_IBUFCTRL_HDIOB_M_I_O)
+                                                      0.000     0.358 r  ap_clk_0_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.091     0.449    ap_clk_0_IBUF
+    BUFGCE_HDIO_X0Y3     BUFGCE (Prop_BUFCE_BUFGCE_HDIO_I_O)
+                                                      0.017     0.466 r  ap_clk_0_IBUF_BUFG_inst/O
+    X0Y1 (CLOCK_ROOT)    net (fo=2840, routed)        0.724     1.189    fir_bd_i/fir_filter_0/inst/ap_clk
+    SLICE_X25Y138        FDRE                                         r  fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y138        FDRE (Prop_EFF_SLICEM_C_Q)
+                                                      0.038     1.227 r  fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_reg[6]/Q
+                         net (fo=2, routed)           0.088     1.315    fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_reg_n_0_[6]
+    SLICE_X24Y137        FDRE                                         r  fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_load_reg_1259_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock fir_clk rise edge)    0.000     0.000 r  <hidden>
+    AA10                                              0.000     0.000 r  ap_clk_0
+                         net (fo=0)                   0.000     0.000    ap_clk_0_IBUF_inst/I
+    AA10                 INBUF (Prop_INBUF_HDIOB_M_PAD_O)
+                                                      0.646     0.646 r  ap_clk_0_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.646    ap_clk_0_IBUF_inst/OUT
+    AA10                 IBUFCTRL (Prop_IBUFCTRL_HDIOB_M_I_O)
+                                                      0.000     0.646 r  ap_clk_0_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.113     0.759    ap_clk_0_IBUF
+    BUFGCE_HDIO_X0Y3     BUFGCE (Prop_BUFCE_BUFGCE_HDIO_I_O)
+                                                      0.019     0.778 r  ap_clk_0_IBUF_BUFG_inst/O
+    X0Y1 (CLOCK_ROOT)    net (fo=2840, routed)        0.833     1.610    fir_bd_i/fir_filter_0/inst/ap_clk
+    SLICE_X24Y137        FDRE                                         r  fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_load_reg_1259_reg[6]/C
+                         clock pessimism             -0.365     1.245    <hidden>
+    SLICE_X24Y137        FDRE (Hold_FFF2_SLICEL_C_D)
+                                                      0.047     1.292    fir_bd_i/fir_filter_0/inst/fir_filter_float_bool_history_2_load_reg_1259_reg[6]
+  -------------------------------------------------------------------
+                         required time                         -1.292    <hidden>
+                         arrival time                           1.315    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.023    <hidden>
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         fir_clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { ap_clk_0 }
+
+Check Type        Corner  Lib Pin   Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location          Pin
+Min Period        n/a     BUFGCE/I  n/a            1.122         10.000      8.878      BUFGCE_HDIO_X0Y3  ap_clk_0_IBUF_BUFG_inst/I
+Low Pulse Width   Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X27Y150     fir_bd_i/fir_filter_0/inst/accumulator_fu_198_reg[0]/C
+High Pulse Width  Slow    FDRE/C    n/a            0.275         5.000       4.725      SLICE_X27Y150     fir_bd_i/fir_filter_0/inst/accumulator_fu_198_reg[0]/C
+
+
+

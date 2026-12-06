@@ -49,15 +49,16 @@ data are identical so every version is checked against the same test.
 
 ### Vivado post-route results
 
-| | Baseline | V3 | V4 |
-|---|---:|---:|---:|
-| LUT | 390 | 7,399 | 2,440 |
-| FF | 512 | 11,256 | 2,090 |
-| DSP48E2 | 5 | 129 | 30 |
-| Total power (est.) | 0.486 W | 0.786 W | 0.591 W |
+| | Baseline | V1 | V2 | V3 | V4 |
+|---|---:|---:|---:|---:|---:|
+| WNS (ns) | +6.198 | +6.131 | +5.655 | +5.351 | +3.158 |
+| LUT | 390 | 653 | 8,449 | 7,399 | 2,440 |
+| FF | 512 | 2,810 | 13,116 | 11,256 | 2,090 |
+| DSP48E2 | 5 | 5 | 183 | 129 | 30 |
+| Total power (est.) | 0.486 W | 0.506 W | 0.872 W | 0.786 W | 0.591 W |
 
-Power figures are vectorless Vivado estimates (confidence: Low). V1/V2 were
-evaluated at HLS level only. Timing covers the internal 10 ns clock; external
+Power figures are vectorless Vivado estimates (confidence: Low). All five
+versions meet the 10 ns clock after routing. Timing covers the internal 10 ns clock; external
 I/O delays were not constrained and no physical board was used.
 
 ## How to run

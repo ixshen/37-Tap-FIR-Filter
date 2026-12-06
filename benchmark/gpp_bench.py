@@ -36,8 +36,7 @@ def bench(fn, reps, runs=7):
 
 xs = x.tolist()
 t_ser, y_ser = bench(lambda: fir_serial(xs), 5)
-t_vec, y_vec = bench(lambda: np.convolve(x, h)[:N], 2000)
 
-for name, t, y in [("Python serial loop", t_ser, y_ser), ("NumPy convolve (block)", t_vec, y_vec)]:
+for name, t, y in [("Python serial loop", t_ser, y_ser)]:
     print(f"{name:24s}: {t*1e6:10.2f} us / {N} samples | {N/t/1e6:8.4f} MSPS | "
           f"{t/N*1e9:9.2f} ns/sample | SNR {snr(y):.4f} dB")
