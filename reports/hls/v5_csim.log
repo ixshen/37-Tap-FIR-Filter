@@ -1,0 +1,12 @@
+INFO: [SIM 2] *************** CSIM start ***************
+mingw32-make: 'csim.exe' is up to date.
+Input samples: 1001
+Taps: 37 (symmetric half-taps: 19)
+Group delay: 18 samples
+Maximum error vs Python: 0.000289840733826
+Comparison tolerance: 0.0005
+Mismatched samples: 0
+Steady-state SNR: 22.711009897 dB
+PASS
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
