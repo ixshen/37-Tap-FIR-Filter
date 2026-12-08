@@ -1,7 +1,7 @@
 # 37-Tap Symmetric FIR Filter — Python → C++ → Vitis HLS → Vivado
 
 SEEL4673 DSP Architectures, Group Project 1 (UTM, Session 2026/2027-1).
-Group members: Chan Jia Ming ; Joshua looi Kin-U ; Lim Wei Quan
+Group members: Joshua looi Kin-U ; Lim Wei Quan ; Loo Ix Shen
 
 A causal 37-tap Hamming-windowed bandpass FIR recovers a 10 MHz sine buried in
 AWGN (sampled at 50 MSPS). The filter is designed in Python, re-implemented in
